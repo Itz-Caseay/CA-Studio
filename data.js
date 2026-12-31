@@ -42,7 +42,7 @@ window.CA = {
       songs: [
         { title: 'Bold', note: 'feat. Tonni SS', streams: '8.5K+' },
         { title: 'Chase Him', streams: '1.6K+' },
-        { title: '#RAM', streams: '1.3K+' },
+        { title: '#RAM', streams: '1.3K+', audio: "audio/caseay/bold.mp3" },
         
         // { title: 'Bold', note: 'feat. Tonni SS', status: 'Coming soon' }
       ]
