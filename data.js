@@ -40,9 +40,10 @@ window.CA = {
     {
       slug: 'caseay', name: 'Caseay', genre: '', link: 'https://thatguapman.vercel.app', image: 'images/artists/artist-1.jpg',
       songs: [
-        { title: 'Chase Him', streams: '1.4K+' },
-        { title: '#RAM', streams: '500+' },
-        { title: 'Bold', note: 'feat. Tonni SS', status: 'Coming soon' }
+        { title: 'Chase Him', streams: '1.6K+' },
+        { title: '#RAM', streams: '1.3K+' },
+        { title: 'Bold', note: 'feat. Tonni SS', streams: '8.5K+' }
+        // { title: 'Bold', note: 'feat. Tonni SS', status: 'Coming soon' }
       ]
     }
   ]
